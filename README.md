@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Oratile 👋
 
-<!--
-**call-me-oraa/call-me-oraa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Previous IT Helpdesk Intern at an MSP, working towards SOC analyst and detection engineering roles.
 
-Here are some ideas to get you started:
+🌐 **Portfolio:** https://call-me-oraa.github.io
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+- CompTIA Security+
+- Microsoft Azure Fundamentals (AZ-900)
+- Microsoft SC-900
+- Occupational Certificate: Cybersecurity (NQF 5)
+
+## Projects
+- Azure identity monitoring baseline (in progress
+- Wazuh detection lab (coming soon)
+
+## Next up
+Splunk Core User and Microsoft: AI-900
